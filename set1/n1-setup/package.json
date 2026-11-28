@@ -1,0 +1,23 @@
+{
+  "name": "n1-setup",
+  "version": "1.0.0",
+  "description": "N1 - Project setup and package management activity for ELEC 3 Node.js",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "keywords": [
+    "nodejs",
+    "npm",
+    "elec3"
+  ],
+  "author": "John Patrick Mararac Comadre",
+  "license": "ISC",
+  "dependencies": {
+    "dayjs": "^1.11.23"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}

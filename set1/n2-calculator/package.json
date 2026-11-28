@@ -1,0 +1,11 @@
+{
+  "name": "n2-calculator",
+  "version": "1.0.0",
+  "description": "N2 - Modular calculator using custom CommonJS modules",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "John Patrick Mararac Comadre",
+  "license": "ISC"
+}
