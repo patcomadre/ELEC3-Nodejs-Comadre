@@ -1,0 +1,11 @@
+{
+  "name": "n6-middleware",
+  "version": "1.0.0",
+  "description": "N6 - Students API from N5 extended with logger and JSON header middleware",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "John Patrick Mararac Comadre",
+  "license": "ISC"
+}
