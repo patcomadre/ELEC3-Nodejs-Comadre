@@ -1,0 +1,11 @@
+{
+  "name": "n4-server",
+  "version": "1.0.0",
+  "description": "N4 - Basic HTTP server using the built-in http module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "John Patrick Mararac Comadre",
+  "license": "ISC"
+}

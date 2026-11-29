@@ -1,0 +1,11 @@
+{
+  "name": "n5-api",
+  "version": "1.0.0",
+  "description": "N5 - REST-style students API using the built-in http module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "John Patrick Mararac Comadre",
+  "license": "ISC"
+}
